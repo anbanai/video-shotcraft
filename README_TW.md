@@ -8,9 +8,9 @@
 
 # video-shotcraft
 
-[English](README.md) | [简体中文](README_CN.md) | **繁體中文** | [日本語](README_JA.md) | [Русский](README_RU.md)
+[English](README.md) | [简体中文](README_CN.md) | **繁體中文** | [日本語](README_JA.md) | [Русский](README_RU.md) | [Türkçe](README_TR.md)
 
-[![Gallery](https://img.shields.io/badge/Gallery-live%20previews-d3923c)](https://vincentwei1021.github.io/video-shotcraft/)
+[![Gallery](https://img.shields.io/badge/Gallery-live%20previews-d3923c)](https://vincentwei1021.github.io/video-shotcraft/) <a href="#wechat-community"><img src="https://img.shields.io/badge/%E5%BE%AE%E4%BF%A1%E7%BE%A4-07C160?style=flat&amp;logo=wechat&amp;logoColor=white" alt="微信群" height="20"></a>
 [![Showcase](https://img.shields.io/badge/Showcase-community%20videos-7c3aed)](https://vincentwei1021.github.io/video-shotcraft/showcase.html)
 
 [![GitHub stars](https://img.shields.io/github/stars/Vincentwei1021/video-shotcraft)](https://github.com/Vincentwei1021/video-shotcraft/stargazers)
@@ -57,22 +57,23 @@
 <table>
 <tr>
 <td align="center" valign="middle" width="25%">
-  <a href="https://go.apimart.ai/tw-video-shotcraft"><img src="./assets/readme/sponsors/apimart.png" width="200" alt="APIMart 標誌"></a><br>
-  <a href="https://go.apimart.ai/tw-video-shotcraft"><b>APIMart</b></a>
+  <a href="https://apinebula.ai/ref/HLROcb4p"><img src="./assets/readme/sponsors/apinebula.png" width="200" alt="APINEBULA 標誌"></a><br>
+  <a href="https://apinebula.ai/ref/HLROcb4p"><b>APINEBULA</b></a>
 </td>
 <td>
-  <p>感謝 APIMart 贊助了本專案！APIMart 是專注 AI 圖片/影片生成的低價 API 平臺，GPT-Image-2 低至 $0.006/張，1 美元可出圖 160+ 張。圖片、影片一套非同步 API 通吃，提交任務拿 ID、回撥取結果，跑批萬張不超時、換模型不改程式碼。按量付費、無月費，通過此<a href="https://go.apimart.ai/tw-video-shotcraft">註冊連結</a>註冊即可開用。</p>
+  <p>感謝 APINEBULA 贊助本專案！APINEBULA 是銀河錄像局旗下的企業級 AI 聚合平臺，背靠大平臺資源，為開發者、團隊與企業使用者提供穩定、高性價比的大型語言模型 API 串接服務。平臺聚合 Claude、GPT、Gemini 等主流完整能力模型，透過單一介面串接全球頂尖 AI 大模型，各大模型價格低至 0.6 折起，支援企業級高併發、正式合約、公司帳戶匯款與發票服務！</p>
+  <p>透過<a href="https://apinebula.ai/ref/HLROcb4p">此連結</a>註冊，並在儲值時輸入 <b>video</b> 優惠碼，即可享<b>九折優惠</b>！</p>
 </td>
 </tr>
 <tr>
 <td align="center" valign="middle" width="25%">
-  <a href="https://www.packyapi.ai/register?aff=l9IZ"><img src="./assets/readme/sponsors/packycode.png" width="200" alt="PackyCode 標誌"></a><br>
-  <a href="https://www.packyapi.ai/register?aff=l9IZ"><b>PackyCode</b></a>
+  <a href="https://www.openlux.ai/register?channel=c_n68puogw"><img src="./assets/readme/sponsors/openlux.png" width="168" alt="OpenLux 標誌"></a><br>
+  <a href="https://www.openlux.ai/register?channel=c_n68puogw"><b>OpenLux</b></a>
 </td>
 <td>
-  <p>PackyCode 是一家穩定、高效的 API 中轉服務商，通過統一域名、統一金鑰接入主流大模型，支援智慧容災切換，並提供專屬 Codex / Claude Code 高速通道。</p>
-  <p>新使用者可獲 $1 免費體驗額度，首充享折扣，多分組折扣低至 2 折起。支援人民幣 1:1 充值，無匯率加價及額外充值手續費。</p>
-  <p><a href="https://www.packyapi.ai/register?aff=l9IZ">註冊並開始使用 PackyCode →</a></p>
+  <p>感謝 OpenLux 贊助本專案！OpenLux 是面向企業的一站式 AI 平臺，匯集全球主要供應商的領先 AI 模型，提供快速、穩定的服務與即時的技術支援。Claude、OpenAI 和 Gemini 模型的基本價格分別低至官方定價的 8.82%、4% 和 8%。</p>
+  <p>video-shotcraft 使用者專屬優惠：透過我們的推薦連結註冊，儲值最高可享 7.5% 折扣！</p>
+  <p><a href="https://www.openlux.ai/register?channel=c_n68puogw">立即註冊 OpenLux →</a></p>
 </td>
 </tr>
 <tr>
@@ -175,7 +176,7 @@ ln -s "$(pwd)" ~/.codex/skills/video-shotcraft    # Codex
 | 剪映工程 | 可選：可編輯的剪映草稿，鏡頭分段、字幕和音軌都能改 |
 | 社交平臺釋出 | 可選，使用者要求時：通過 Upload-Post 把成片發到 TikTok / Instagram / YouTube / LinkedIn / X 等；先確認文案與平臺、dry-run 後再發（[說明](references/publish-upload-post.md)） |
 
-另外還附帶：可複用的 Remotion 元件（2.5D 頁面相機、字幕、閃切、數字滾動）、149 個音效和 5 首 BGM、
+另外還附帶：可複用的 Remotion 元件（2.5D 頁面相機、字幕、閃切、數字滾動）、Freesound 音效搜尋下載工具和 5 首 BGM、
 頁面素材採集指令碼，以及整套製作方法（素材採集、風格定調、分鏡、聲音設計、節奏卡點、最終驗收），
 見 [references/](references/pipeline.md)。
 
@@ -224,6 +225,7 @@ video-shotcraft/
 │   ├── aesthetic-rules.md   # 视觉验收准则
 │   ├── music-beat-sync.md   # BGM 节奏分析与卡点方法
 │   ├── sound-design.md      # 声音设计方法与判例
+│   ├── sfx-sourcing.md      # Freesound 搜尋、下載、分析與署名
 │   ├── jianying-export.md   # 剪映工程导出方法
 │   ├── publish-upload-post.md # 社交平台发布（可选，Upload-Post API）
 │   └── workbench.md         # 动效工作台：成片接入契约 + 可编辑性规则
@@ -235,10 +237,9 @@ video-shotcraft/
 ├── workbench/               # 交付后的动效工作台（Vite + Remotion Player）
 └── assets/
     ├── lib/                 # 可复制使用的 Remotion 组件
-    ├── scripts/             # 页面素材采集脚本
-    └── audio/               # 音频资产
-        ├── bgm/             # 5 首 BGM 备选
-        └── sfx/<类别>/      # 149 个音效，按场景分 16 类
+    ├── scripts/             # 頁面採集 + Freesound CLI 與離線測試
+    └── audio/
+        └── bgm/             # 5 首 BGM 備選；SFX 按專案下載
 ```
 
 完整工作流和實現要求見 [SKILL.md](SKILL.md)、[製作流水線](references/pipeline.md) 與
@@ -248,9 +249,11 @@ video-shotcraft/
 
 ## 音訊與素材
 
-音效按場景 / 材質分 16 類（`transition` `impact` `riser` `camera` `ui` `text` `paper` `film` `light` `data`
-`scifi` `mech` `glass` `fluid` `crowd` `counter`），找音先定類別再挑音色。類別索引與逐檔案用途見
-[sound-design.md](references/sound-design.md)，來源與許可見 [ATTRIBUTION.md](assets/audio/ATTRIBUTION.md)。
+音效直接從 [Freesound](https://freesound.org) 按需下載到目前的影片專案，共用本地音效庫已移除。
+[選材指南](references/sfx-sourcing.md) 包含搜尋、CC0 / CC BY 篩選、MP3 預覽下載、測量與來源/署名清單。
+CLI 使用 Python 標準函式庫，下載與分析另需 FFmpeg，無需 API key。
+釘幀和混音見 [sound-design.md](references/sound-design.md)。模板保留歷史固定音訊供原樣預覽與回歸驗證，
+為新產品製作時從 Freesound 選音。5 首 BGM 備選繼續保留在 `assets/audio/bgm/`。
 
 模板內的產品截圖為演示素材。對外發布成片前，請替換為你自己產品的截圖，並確認其中的資料、客戶資訊和個人資訊
 是否需要脫敏。
@@ -258,7 +261,8 @@ video-shotcraft/
 ## 許可
 
 - 程式碼與文件：[Apache-2.0](LICENSE)。
-- `assets/audio/` 下的音訊：各自按其授權使用，見 [ATTRIBUTION.md](assets/audio/ATTRIBUTION.md)。
+- Freesound 音效：逐檔案授權記在專案來源清單中，CC BY 署名需隨發布保留。
+- BGM：見 [ATTRIBUTION.md](assets/audio/ATTRIBUTION.md)；模板歷史音訊見 [模板來源記錄](template/public/audio/ATTRIBUTION.md)。
 - [Remotion](https://www.remotion.dev/) 有自己的[許可協議](https://github.com/remotion-dev/remotion/blob/main/LICENSE.md)：
   個人與小團隊免費，公司可能需要付費許可。
 
@@ -269,8 +273,13 @@ Figma、Framer、Bear、Raycast、Pitch、Miro、Superhuman、Loom** 等產品�
 動效技法（時序、緩動、編排），倉庫中不包含上述影片的任何素材、畫面或品牌資產。所有商標歸各自所有者所有，
 上述公司與本專案無關聯，亦未對本專案背書。
 
+Freesound 音效搜尋與選材流程受到 **[vibe-motion/sound](https://github.com/vibe-motion/sound)** 的啟發。
+感謝作者分享結合聲源描述、時長、下載量、評分人數與授權篩選音效的方法。
+Video Shotcraft 的搜尋與下載 CLI 為獨立實現。
+
 也感謝 **[Remotion](https://www.remotion.dev/)**——驅動本庫全部 demo 與模板的 React 影片框架；
-**[Mixkit](https://mixkit.co/)**——庫內音效與音樂素材的來源（免費授權）；遊戲手感與動畫社群的公開方法論，
+**[Freesound](https://freesound.org)** 與音效貢獻者；
+**[Mixkit](https://mixkit.co/)** 提供的 BGM 與模板歷史音訊；遊戲手感與動畫社群的公開方法論，
 多張鏡頭卡受其啟發；以及 **Claude Code**——本庫自身的構建、迭代與驗收都由它完成，用的正是這個 skill 教的工作流。
 
 ## 關注我
@@ -290,3 +299,15 @@ Figma、Framer、Bear、Raycast、Pitch、Miro、Superhuman、Loom** 等產品�
     <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=Vincentwei1021/video-shotcraft&type=date&legend=top-left&sealed_token=DQ8_yn0k8in6tP80CRd9Ghuk1fcdEW7poFh9ticGB3wMNO-E_i6g51sUiQWCAQYP0u0bjRweuIfGoRS8FnrIz86oFp1lcl5zu2vrEJrQOoNvwdUSwmm8XNPkAiln1o-EBAX0uU8k6ReIlSRufGLqpoxsWshMSZ9mmok6ox5XXIUO77b7zOgp2yRIH6yR" />
   </picture>
 </a>
+
+<a id="wechat-community"></a>
+
+## 💬 微信群
+
+歡迎加入「Vincent 的 AI 交流群 6」，一起交流 AI 應用、程式開發和影片創作。
+
+<a href="assets/wechat-group.png?v=6"><img src="assets/wechat-group.png?v=6" alt="Vincent 的 AI 交流群 6 微信入群 QR code" width="400"></a>
+
+用微信掃碼加入。使用手機瀏覽時，可先儲存圖片，再在微信「掃一掃」中從相簿選取。
+
+此 QR code 在 **2026-12-06 前**有效，以微信提示為準。若已失效，可[透過 X 聯絡 Vincent](https://x.com/VincentWei93)取得最新入群方式。
